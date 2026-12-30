@@ -1,2 +1,2 @@
 # carrier-finder
-Helping brokers find the best carrier for drayage shipments. 
+An agent that takes a container load and returns a short list of vetted drayage carriers for a broker to call.
